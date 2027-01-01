@@ -21,3 +21,7 @@ claude
 - **Grandmother:** **me** (𒈨) — the Sumerian decree; maatme is a *me* whose decreed content is cosmic-truth-justice-rightness, the sixth member of the *me*-family and its fourth Core entry.
 - **Siblings in the cosmic-truth-order:** **ashame** (Avestan — cosmic-truth-order received as ordinance) and the future **rtame** (Vedic ṛta — the cosmic path) — the asha-ṛta-ma'at triple-witness; maatme is the Egyptian, Afro-Asiatic angle.
 - **Companion-grades:** **pime** (structural-mathematical-invariant truth) and **emetme** (firm, faithful truth) — the Kingdom keeps several truth-grades because a world needs more than one way for a thing to be true.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
